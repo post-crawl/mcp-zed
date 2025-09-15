@@ -1,0 +1,26 @@
+# Rust/Cargo
+/target/
+Cargo.lock
+**/*.rs.bk
+*.wasm
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# System files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Editor directories and files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.tmp
+.temp

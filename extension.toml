@@ -1,0 +1,10 @@
+id = "mcp-server-postcrawl"
+name = "PostCrawl MCP Server"
+description = "Model Context Protocol Server for PostCrawl - Reddit & TikTok Content Extraction"
+version = "0.0.1"
+schema_version = 1
+authors = ["PostCrawl Team <support@postcrawl.com>"]
+repository = "https://github.com/post-crawl/mcp-zed"
+
+[context_servers.mcp-server-postcrawl]
+name = "PostCrawl MCP Server - Reddit & TikTok"
